@@ -1,0 +1,19 @@
+​<LinearLayout android:layout_height="match_parent" android:layout_width="match_parent" android:orientation="vertical" android:padding="12dp" xmlns:android="[http://schemas.android.com/apk/res/android](http://schemas.android.com/apk/res/android)" xmlns:app="[http://schemas.android.com/apk/res-auto](http://schemas.android.com/apk/res-auto)">
+​<androidx.media3.ui.PlayerView
+android:id="@+id/playerView"
+android:layout_width="match_parent"
+android:layout_height="230dp"
+android:background="#000000"
+app:use_controller="true" />
+​<TextView android:id="@+id/statusText" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_width="match_parent" android:text="Статус: очікування плейлиста" android:textStyle="bold"/>
+​<LinearLayout android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_width="match_parent" android:orientation="horizontal">
+​<EditText android:hint="Встав URL плейлиста або потоку" android:id="@+id/playlistInput" android:inputType="textUri" android:layout_height="wrap_content" android:layout_weight="1" android:layout_width="0dp"/>
+​<Button android:id="@+id/addButton" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_width="wrap_content" android:text="Додати"/>
+</LinearLayout>
+​<androidx.recyclerview.widget.RecyclerView
+android:id="@+id/playlistRecycler"
+android:layout_width="match_parent"
+android:layout_height="0dp"
+android:layout_marginTop="8dp"
+android:layout_weight="1" />
+​</LinearLayout>
